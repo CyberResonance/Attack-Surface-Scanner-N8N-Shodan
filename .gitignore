@@ -1,0 +1,8 @@
+# Local secrets / environment
+config.env
+*.env
+!*.env.example
+
+# Python
+__pycache__/
+*.pyc
